@@ -1,0 +1,6 @@
+.env
+*.log
+!important.log
+*.temp
+node_modules/
+config.txt
